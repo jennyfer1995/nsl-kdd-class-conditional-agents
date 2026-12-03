@@ -1,0 +1,28 @@
+{
+  "train_duplicates": 0,
+  "test_duplicates": 0,
+  "n_train": 125973,
+  "n_test": 22544,
+  "n_features_encoded": 122,
+  "train_counts": {
+    "Normal": 67343,
+    "DoS": 45927,
+    "Probe": 11656,
+    "R2L": 995,
+    "U2R": 52
+  },
+  "test_counts": {
+    "Normal": 9711,
+    "DoS": 7458,
+    "Probe": 2421,
+    "R2L": 2754,
+    "U2R": 200
+  },
+  "class_weights": {
+    "Normal": 0.374,
+    "DoS": 0.549,
+    "Probe": 2.162,
+    "R2L": 25.321,
+    "U2R": 484.512
+  }
+}

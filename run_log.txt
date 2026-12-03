@@ -1,0 +1,28 @@
+[08:27:28] Loading and preprocessing NSL-KDD
+[08:27:29] Tier 1 binary: DecisionTree
+[08:27:30] Tier 1 binary: RandomForest
+[08:27:42] Tier 1 binary: GaussianNB
+[08:27:43] Tier 1 binary: KNN
+[08:27:56] Tier 1 binary: LinearSVM
+[08:27:58] Tier 1 binary: XGBoost
+[08:28:01] Tier 1 5class: DecisionTree
+[08:28:02] Tier 1 5class: RandomForest
+[08:28:12] Tier 1 5class: GaussianNB
+[08:28:12] Tier 1 5class: KNN
+[08:28:24] Tier 1 5class: LinearSVM
+[08:28:33] Tier 1 5class: XGBoost
+[08:28:49] Best single models: {'binary': 'DecisionTree', '5class': 'XGBoost'}
+[08:28:49] Feature Reasoning Agent: mutual information on KDDTrain+ (cached after first run)
+[08:29:21] Tuning alpha on an 80/20 stratified validation split of KDDTrain+
+[08:30:12] Selected alpha = 0.7
+[08:30:12] Class-conditional agents, k = 15
+[08:30:16] Class-conditional agents, k = 25
+[08:30:22] Class-conditional agents, k = 35
+[08:30:27] Paired bootstrap on KDDTest+ (B = 500)
+[08:30:32] 5-fold stratified CV on KDDTrain+ (in-distribution)
+[08:30:32]   fold 1/5
+[08:30:56]   fold 2/5
+[08:31:22]   fold 3/5
+[08:31:59]   fold 4/5
+[08:32:26]   fold 5/5
+[08:32:50] Done. Results are in the repository folder.

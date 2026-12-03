@@ -1,0 +1,74 @@
+{
+  "Normal": [
+    "src_bytes",
+    "dst_bytes",
+    "diff_srv_rate",
+    "same_srv_rate",
+    "dst_host_srv_count",
+    "flag_SF",
+    "dst_host_same_srv_rate",
+    "dst_host_diff_srv_rate",
+    "dst_host_srv_serror_rate",
+    "dst_host_serror_rate"
+  ],
+  "DoS": [
+    "src_bytes",
+    "diff_srv_rate",
+    "same_srv_rate",
+    "dst_host_serror_rate",
+    "dst_host_diff_srv_rate",
+    "dst_host_srv_serror_rate",
+    "count",
+    "flag_S0",
+    "serror_rate",
+    "srv_serror_rate"
+  ],
+  "Probe": [
+    "src_bytes",
+    "dst_host_diff_srv_rate",
+    "dst_host_same_src_port_rate",
+    "dst_host_srv_diff_host_rate",
+    "dst_host_srv_count",
+    "service_eco_i",
+    "dst_host_rerror_rate",
+    "diff_srv_rate",
+    "dst_host_same_srv_rate",
+    "rerror_rate"
+  ],
+  "R2L": [
+    "src_bytes",
+    "dst_bytes",
+    "hot",
+    "dst_host_srv_count",
+    "dst_host_srv_diff_host_rate",
+    "service_ftp_data",
+    "srv_count",
+    "count",
+    "dst_host_count",
+    "duration"
+  ],
+  "U2R": [
+    "duration",
+    "root_shell",
+    "hot",
+    "service_telnet",
+    "num_file_creations",
+    "dst_host_count",
+    "dst_host_srv_count",
+    "num_compromised",
+    "dst_bytes",
+    "src_bytes"
+  ],
+  "Global": [
+    "src_bytes",
+    "diff_srv_rate",
+    "same_srv_rate",
+    "dst_host_diff_srv_rate",
+    "dst_bytes",
+    "dst_host_srv_count",
+    "count",
+    "dst_host_same_srv_rate",
+    "dst_host_serror_rate",
+    "serror_rate"
+  ]
+}
